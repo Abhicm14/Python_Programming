@@ -1,0 +1,10 @@
+{
+    "name": "Abhishek",
+    "Country": "India",
+    "City": "Bengaluru",
+    "Skills": [
+        "C Programming",
+        "Shell Scripting",
+        "Python"
+    ]
+}
